@@ -32,7 +32,7 @@ jobs:
           npx cap init "المصحف" com.mushaf.app --web-dir=www
           npx cap add android
 
-            - name: App icon
+      - name: App icon
         run: |
           RES=android/app/src/main/res
           rm -rf $RES/mipmap-anydpi-v26
